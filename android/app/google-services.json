@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "970725366335",
+    "project_id": "user-admin-gk2025-thuong",
+    "storage_bucket": "user-admin-gk2025-thuong.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970725366335:android:e7d75503e821a44665b68a",
+        "android_client_info": {
+          "package_name": "com.example.user_admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVvkipfKJISHBtes7XNQJjXXke_1q5IDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
